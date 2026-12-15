@@ -197,9 +197,11 @@ section{padding:clamp(72px,10vw,128px) 0}
 .flow-row i{flex:none;width:28px;height:28px;border-radius:8px;background:var(--forest);color:var(--lime);display:grid;place-items:center;font-style:normal;font-family:var(--serif);font-size:.9rem}
 .flow-row span{color:var(--muted);margin-left:auto;font-size:.78rem}
 .flow-arrow{height:14px;width:1.5px;background:#a9b4a3;margin-left:27px}
+.flow-cap{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:6px}
 @media (max-width:860px){
   .project{grid-template-columns:1fr}
-  .project:nth-child(even) .p-media{order:0}
+  .p-media,.project:nth-child(even) .p-media{order:2;border-top:1px solid var(--line)}
+  .p-media.contain{border-top:0}
   .p-media{min-height:0}
 }
 
